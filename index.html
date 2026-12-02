@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planta Baixa | Empresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="topo-conteudo">
+            <p class="marca">EMPRESA</p>
+            <h1>Planta baixa da empresa</h1>
+            <p class="subtitulo">
+                Conheça nossos ambientes e os objetos de cada espaço.
+            </p>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#planta">Planta baixa</a>
+            <a href="#legenda">Legenda</a>
+        </nav>
+    </header>
+
+    <main id="inicio">
+
+        <section class="introducao">
+            <h2>Nossos ambientes</h2>
+            <p>
+                Selecione um dos cinco cômodos na planta
+                para visualizar sua descrição e seus objetos.
+            </p>
+        </section>
+
+        <!-- PLANTA BAIXA -->
+        <section class="planta-secao" id="planta">
+
+            <div class="planta-titulo">
+                <h2>Planta baixa</h2>
+                <p>Clique em um ambiente para ver seus detalhes.</p>
+            </div>
+
+            <div class="planta">
+
+                <img src="planta.png"
+                     alt="Planta baixa da empresa">
+
+                <!-- Botões dos cômodos -->
+                <a class="area area-recepcao"
+                   href="#recepcao">
+                    Recepção
+                </a>
+
+                <a class="area area-copa"
+                   href="#copa">
+                    Copa
+                </a>
+
+                <a class="area area-banheiro"
+                   href="#banheiro">
+                    Banheiro
+                </a>
+
+                <a class="area area-reunioes"
+                   href="#reunioes">
+                    Sala de reuniões
+                </a>
+
+                <a class="area area-escritorio"
+                   href="#escritorio">
+                    Escritório
+                </a>
+
+            </div>
+
+            <p class="dica">
+                Clique em um cômodo para visualizar as informações.
+            </p>
+
+        </section>
+
+        <!-- INFORMAÇÕES DOS CÔMODOS -->
+        <section class="informacoes">
+
+            <div class="mensagem-inicial">
+                <h2>Informações dos cômodos</h2>
+                <p>
+                    Você ainda não selecionou um ambiente.
+                    Clique em um dos cinco cômodos da planta.
+                </p>
+            </div>
+
+            <!-- RECEPÇÃO -->
+            <article class="info" id="recepcao">
+
+                <h2>Recepção</h2>
+
+                <p>
+                    Espaço destinado ao atendimento e à
+                    recepção de visitantes da empresa.
+                </p>
+
+                <h3>Objetos obrigatórios</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> balcão de atendimento, sofá e cadeira.</li>
+                    <li><strong>Portas:</strong> porta de entrada.</li>
+                </ul>
+
+            </article>
+
+            <!-- ESCRITÓRIO -->
+            <article class="info" id="escritorio">
+
+                <h2>Escritório</h2>
+
+                <p>
+                    Ambiente utilizado pelos funcionários
+                    para realizar atividades administrativas.
+                </p>
+
+                <h3>Objetos obrigatórios</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> pelo menos 4 mesas de trabalho, cadeiras e armário.</li>
+                    <li><strong>Eletrodomésticos e eletrônicos:</strong> computadores e impressora 3D.</li>
+                </ul>
+
+            </article>
+
+            <!-- SALA DE REUNIÕES -->
+            <article class="info" id="reunioes">
+
+                <h2>Sala de reuniões</h2>
+
+                <p>
+                    Local destinado a reuniões, conversas
+                    em equipe e apresentações.
+                </p>
+
+                <h3>Objetos obrigatórios</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> mesa de reunião e 6 cadeiras.</li>
+                    <li><strong>Eletrodomésticos e eletrônicos:</strong> TV.</li>
+                    <li><strong>Portas:</strong> porta.</li>
+                </ul>
+
+            </article>
+
+            <!-- COPA -->
+            <article class="info" id="copa">
+
+                <h2>Copa</h2>
+
+                <p>
+                    Espaço utilizado para refeições e preparo
+                    de lanches dos funcionários.
+                </p>
+
+                <h3>Objetos obrigatórios</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> mesa.</li>
+                    <li><strong>Eletrodomésticos e eletrônicos:</strong> geladeira e micro-ondas.</li>
+                    <li><strong>Hidráulica:</strong> pia.</li>
+                    <li><strong>Portas:</strong> porta.</li>
+                </ul>
+
+            </article>
+
+            <!-- BANHEIRO -->
+            <article class="info" id="banheiro">
+
+                <h2>Banheiro</h2>
+
+                <p>
+                    Ambiente destinado à higiene e às
+                    necessidades pessoais.
+                </p>
+
+                <h3>Objetos obrigatórios</h3>
+
+                <ul>
+                    <li><strong>Hidráulica:</strong> vaso sanitário e pia.</li>
+                    <li><strong>Portas:</strong> porta.</li>
+                </ul>
+
+            </article>
+
+        </section>
+
+        <!-- LEGENDA -->
+        <section class="legenda" id="legenda">
+
+            <h2>Legenda de categorias</h2>
+
+            <p>
+                Os objetos estão organizados conforme
+                as quatro categorias da atividade.
+            </p>
+
+            <div class="categorias">
+
+                <div class="categoria">
+                    <span class="amostra moveis"></span>
+
+                    <div>
+                        <h3>Móveis</h3>
+                        <p>
+                            Balcão, sofá, cadeiras,
+                            mesas e armário.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="categoria">
+                    <span class="amostra eletronicos"></span>
+
+                    <div>
+                        <h3>Eletrodomésticos e eletrônicos</h3>
+                        <p>
+                            Computadores, TV, impressora 3D,
+                            geladeira e micro-ondas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="categoria">
+                    <span class="amostra hidraulica"></span>
+
+                    <div>
+                        <h3>Hidráulica</h3>
+                        <p>Pia e vaso sanitário.</p>
+                    </div>
+                </div>
+
+                <div class="categoria">
+                    <span class="amostra portas"></span>
+
+                    <div>
+                        <h3>Portas</h3>
+                        <p>Portas de acesso aos ambientes.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Planta baixa da empresa -
+            Projeto desenvolvido em HTML e CSS.
+        </p>
+    </footer>
+
+</body>
+</html>
